@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/static/css/main.5dd1aa85.css",
+    "main.js": "/static/js/main.822e362f.js",
+    "static/media/BackGround.png": "/static/media/BackGround.28133d5bd1410d99953a.png",
+    "static/media/Iphone.png": "/static/media/Iphone.59512269abeafe7df363.png",
+    "static/media/Online-Food.png": "/static/media/Online-Food.a3c00c6a2f11f6e80733.png",
+    "static/media/Dine-Out.png": "/static/media/Dine-Out.1309eb06207afbea77b2.png",
+    "static/media/Night-Life.png": "/static/media/Night-Life.88540496c94a542a4965.png",
+    "static/media/collection3.webp": "/static/media/collection3.529bb365afa28d81bea5.webp",
+    "static/media/Zomato-Logo.png": "/static/media/Zomato-Logo.c6cdb75490a0495213ac.png",
+    "static/media/collection1.webp": "/static/media/collection1.58bc82b82edbd3b77183.webp",
+    "static/media/collection2.webp": "/static/media/collection2.ad8b4af2bca0f0aa7e86.webp",
+    "static/media/collection4.webp": "/static/media/collection4.feca610a7de25142be3e.webp",
+    "static/media/App-Store.png": "/static/media/App-Store.97cd96949fa825fd3e29.png",
+    "static/media/Google-Play.png": "/static/media/Google-Play.d1730acf5c0079ecb2e9.png",
+    "static/media/blackLogo.webp": "/static/media/blackLogo.6a4e93ef665f732911ad.webp",
+    "index.html": "/index.html",
+    "main.5dd1aa85.css.map": "/static/css/main.5dd1aa85.css.map",
+    "main.822e362f.js.map": "/static/js/main.822e362f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5dd1aa85.css",
+    "static/js/main.822e362f.js"
+  ]
+}
